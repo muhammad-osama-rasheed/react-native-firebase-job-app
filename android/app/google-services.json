@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "374562015962",
+    "project_id": "jobapp-e09b7",
+    "storage_bucket": "jobapp-e09b7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:374562015962:android:282c8daa6b6952c2faf3e3",
+        "android_client_info": {
+          "package_name": "com.jobapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf6mx3HB1GxKAHGSRdDS0oU_sOKxT8sZQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
